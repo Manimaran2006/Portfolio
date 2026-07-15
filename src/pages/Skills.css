@@ -1,0 +1,106 @@
+/* ===== Base Reset ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background-color:#f8fafc;
+  color:#0f172a;
+  line-height:1.6;
+}
+
+/* ===== Skills Section ===== */
+.skills-section{
+  padding:4rem 1rem;
+}
+
+.container{
+  max-width:1200px;
+  margin:0 auto;
+}
+
+/* ===== Titles ===== */
+.section-title{
+  font-size:2.25rem;
+  text-align:center;
+  margin-bottom:0.5rem;
+  font-weight:600;
+}
+
+.section-subtitle{
+  text-align:center;
+  font-size:1rem;
+  color:#64748b;
+  margin-bottom:3rem;
+}
+
+/* ===== Category Headings ===== */
+.skill-category{
+  font-size:1.5rem;
+  color:#0f172a;
+  margin-top:3rem;
+  margin-bottom:1rem;
+  border-left:4px solid #2563eb;
+  padding-left:0.75rem;
+  font-weight:600;
+}
+
+/* ===== Skills Grid ===== */
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:2rem;
+  margin-bottom:2rem;
+}
+
+/* ===== Skill Card ===== */
+.skill-card{
+  background:#ffffff;
+  padding:2rem;
+  border-radius:1rem;
+  box-shadow:0 4px 12px rgba(0,0,0,0.05);
+  text-align:center;
+  transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* ===== Image ===== */
+.skill-card img{
+  width:48px;
+  height:48px;
+  margin-bottom:1rem;
+  object-fit:contain;
+}
+
+/* ===== Text ===== */
+.skill-card h4{
+  font-size:1.1rem;
+  font-weight:600;
+  margin:0.5rem 0;
+  color:#0f172a;
+}
+
+.skill-card p{
+  font-size:0.95rem;
+  color:#475569;
+  margin-top:0.25rem;
+  line-height:1.5;
+}
+
+/* ===== Responsive ===== */
+@media(max-width:768px){
+  .section-title{
+    font-size:1.8rem;
+  }
+
+  .skills-grid{
+    gap:1.5rem;
+  }
+}

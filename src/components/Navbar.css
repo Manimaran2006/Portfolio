@@ -1,0 +1,83 @@
+/* ===== Navbar ===== */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:#ffffff;
+  border-bottom:1px solid #e2e8f0;
+}
+
+/* container */
+.nav-container{
+  max-width:1200px;
+  font-size: 20px;
+  margin:auto;
+  padding:1rem 1.5rem;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+/* logo */
+.logo{
+  font-size:40px;
+  font-weight:700;
+  color:#0f172a;
+  cursor:pointer;
+}
+
+/* nav links */
+.nav-links{
+  display:flex;
+  gap:1.5rem;
+}
+
+/* links */
+.nav-links a{
+  text-decoration:none;
+  font-weight:500;
+  color:#475569;
+  transition:0.3s;
+}
+
+/* hover */
+.nav-links a:hover{
+  color:#2563eb;
+}
+
+/* active route */
+.nav-links a.active{
+  color:#2563eb;
+  font-weight:600;
+}
+
+/* ===== Mobile ===== */
+.hamburger{
+  display:none;
+  font-size:1.8rem;
+  cursor:pointer;
+}
+
+/* mobile styles */
+@media(max-width:768px){
+
+  .hamburger{
+    display:block;
+  }
+
+  .nav-links{
+    position:absolute;
+    top:70px;
+    right:0;
+    background:white;
+    width:200px;
+    flex-direction:column;
+    padding:1rem;
+    border-left:1px solid #e2e8f0;
+    display:none;
+  }
+
+  .nav-links.active{
+    display:flex;
+  }
+}
